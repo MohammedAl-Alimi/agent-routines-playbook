@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 240" role="img" aria-label="Agent Routines Playbook: scheduled cloud agents that keep your repos alive">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b1220"/>
+      <stop offset="1" stop-color="#101a2c"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#fbbf24"/>
+      <stop offset="0.5" stop-color="#38bdf8"/>
+      <stop offset="1" stop-color="#a78bfa"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="240" rx="12" fill="url(#bg)"/>
+  <rect x="0.5" y="0.5" width="1199" height="239" rx="12" fill="none" stroke="#233149" stroke-width="1"/>
+  <!-- clock/orbit mark -->
+  <g transform="translate(72,50)">
+    <circle cx="70" cy="70" r="62" fill="none" stroke="url(#accent)" stroke-width="5"/>
+    <path d="M70 34 V70 L96 88" fill="none" stroke="url(#accent)" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="132" cy="22" r="10" fill="url(#accent)"/>
+  </g>
+  <text x="240" y="112" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="52" font-weight="800" fill="#e8eefc">Agent Routines Playbook</text>
+  <text x="242" y="156" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="21" fill="#9db1d3">Scheduled cloud agents that keep your repos alive, verified and hands-free.</text>
+  <text x="242" y="192" font-family="ui-monospace, 'SF Mono', Menlo, monospace" font-size="15" fill="#fbbf24">recipe anatomy · prompt skeletons · battle-tested lessons · 5 ready recipes</text>
+</svg>
