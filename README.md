@@ -5,7 +5,7 @@
 <p align="center">
   <a href="LICENSE"><img alt="License: MIT" src="https://img.shields.io/badge/License-MIT-fbbf24.svg"></a>
   <img alt="Works with any AI agent" src="https://img.shields.io/badge/works%20with-any%20AI%20agent-a78bfa.svg">
-  <img alt="5 ready recipes" src="https://img.shields.io/badge/recipes-5%20ready-38bdf8.svg">
+  <img alt="6 ready recipes" src="https://img.shields.io/badge/recipes-6%20ready-38bdf8.svg">
 </p>
 
 # Agent Routines Playbook
@@ -31,7 +31,7 @@ A **watch routine** is the pattern this playbook teaches: the agent maintains ex
 1. **[Agent instructions](AGENT-INSTRUCTIONS.md)**: the executable entry point; an agent follows it start-to-finish to create a working routine.
 2. **[The playbook](PLAYBOOK.md)**: the anatomy of a reliable routine and the battle-tested lessons (why incremental commits, why advisory-framing, why append-only).
 3. **[Templates](templates/)**: the target-file template, the prompt skeleton with placeholders, and an example routine config.
-4. **[5 ready recipes](recipes/)**: proven routine designs you can apply to a repo in minutes.
+4. **[6 ready recipes](recipes/)**: proven routine designs you can apply to a repo in minutes.
 
 Everything is generic. It works for any repo in any language, and contains no account-specific values; every ID is a placeholder your session fills in.
 
@@ -46,6 +46,7 @@ Everything is generic. It works for any repo in any language, and contains no ac
 | [🩺 Repo health check](recipes/repo-health-check.md) | Lint, audit, and security-grep gates going red | Daily pass/fail log with diffs |
 | [🕷️ External service watch](recipes/external-service-watch.md) | A scraper, API, or integration silently breaking | Uptime log + breakage alerts |
 | [🔗 Docs freshness watch](recipes/docs-freshness-watch.md) | Dead links and docs drifting from the code | Stale-doc report |
+| [📐 Docs standards watch](recipes/docs-standards-watch.md) | New documentation standards, style-guide updates, and research | Logged changes + proposed doc improvements |
 
 Each recipe is a complete, tailored prompt plus its target-file layout. Mix and adapt freely; the [prompt skeleton](templates/routine-prompt.md) shows the structure they all share.
 
